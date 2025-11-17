@@ -292,15 +292,15 @@ It's cool if you want to take up less storage, but they don't really use much st
 ## Example Configuration File
 ```
 [Login]
-username = "123"
+cwid = "123"
 password = "super_secret_password_123"
 
 [Term]
 term = "2025 Fall De Anza"
 
 [Settings]
-console_display_cwid = true
-enable_logging = true
+display_cwid = true
+enable_logs = true
 watch_for_open_seats = true
 
 [Notifications]
@@ -319,7 +319,7 @@ waitlist = true
 # It's fine though since we have default options.
 [[Course]]
 primary = "27470"
-waitlist = false
+waitlist = true
 
 # This course only has the primary CRN.
 [[Course]]
